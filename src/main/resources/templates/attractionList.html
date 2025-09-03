@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="https://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1>Attraktioner</h1>
+<table>
+    <thead>
+    <tr>
+        <th>Name</th>
+        <th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr th:each="turistAttraction: ${attractions}">
+        <td th:text="${turistAttraction.name}"></td>
+        <td th:text="${turistAttraction.description}"></td>
+        </td>
+    </tr>
+    </tbody>
+</table>
+</body>
+</html>
